@@ -1,0 +1,1 @@
+This project will allow me to practice my html and css (especially my flexbox) skills
